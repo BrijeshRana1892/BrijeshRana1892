@@ -13,6 +13,8 @@ I'm Brijesh, a software engineer and Master's student in Computer Science at Cal
 <p align="center">
   <a href="https://brijesh-rana-portfolio.vercel.app"><b>Portfolio</b></a>
   &nbsp;&nbsp;|&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/brijesh-tech"><b>LinkedIn</b></a>
+  &nbsp;&nbsp;|&nbsp;&nbsp;
   <a href="https://x.com/Brijesh0302"><b>X @Brijesh0302</b></a>
   &nbsp;&nbsp;|&nbsp;&nbsp;
   <b>Long Beach, California</b>
