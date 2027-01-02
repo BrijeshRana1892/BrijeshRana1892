@@ -1,257 +1,150 @@
 <div align="center">
 
-<img src="assets/header.svg" width="100%" alt="Brijesh Rana: Software Engineer, AI/ML Developer, MS CS at CSULB" />
+<img src="assets/hero.svg" width="100%" alt="Brijesh Rana. I build web apps, the services behind them, and the checks that stop a bad release. Dots run along a track; one is held at a gate until a fingerprint lets it through." />
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=1600&pause=600&color=00D4FF&center=true&vCenter=true&repeat=true&width=680&height=28&lines=%24+initializing+brijesh.system...;%24+loading+modules%3A+ai+%7C+fullstack+%7C+cloud+%7C+gpu...;%24+status%3A+ONLINE+%E2%9C%93+ready+to+build;%24+open_to%3A+new_opportunities.apply()" alt="Typing SVG" /></a>
+<br><br>
 
-<br>
-
-<img src="https://img.shields.io/badge/📍_Long_Beach,_CA-0e0e1a?style=flat-square" alt="Long Beach, CA" />
-<img src="https://img.shields.io/badge/🎓_MS_CS_@_CSULB_'26-6C63FF?style=flat-square" alt="MS CS at CSULB, 2026" />
-<img src="https://img.shields.io/badge/🟢_Open_to_opportunities-10b981?style=flat-square" alt="Open to opportunities" />
+<a href="https://brijesh-rana-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-6c63ff?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>&nbsp; <a href="https://www.linkedin.com/in/brijesh-tech"><img src="https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge" alt="LinkedIn" /></a>&nbsp; <a href="https://x.com/Brijesh0302"><img src="https://img.shields.io/badge/Brijesh0302-110e29?style=for-the-badge&logo=x&logoColor=white" alt="X, @Brijesh0302" /></a>
 
 </div>
 
----
+I'm a software engineer with 3+ years of experience across backend services, React apps and AI tooling. I just finished my M.S. in Computer Science at Cal State Long Beach, and I'm looking for a full-time software engineering role.
 
-## 🧠 About Me
+```ts
+// brijesh.config.ts
 
-```js
-// brijesh.config.ts — last updated: today
-
-const brijesh = {
-  pronouns: "he" | "him",
-  code:     ["Python", "TypeScript", "JavaScript", "C++", "CUDA"],
-
-  focus: {
-    current:  "Agentic AI systems & multi-agent orchestration",
-    building: "Cinematic 3D portfolio with Three.js + Next.js",
-    learning: "Transformers, RL, multimodal pipelines & GPU programming",
-  },
-
-  technologies: {
-    ai:       ["PyTorch", "TensorFlow", "LangChain", "RAG", "OpenAI API"],
-    frontend: ["React", "Next.js", "Three.js", "Tailwind", "Framer Motion"],
-    backend:  ["FastAPI", "Node.js", "Express", "WebSockets", "GraphQL"],
-    data:     ["PostgreSQL", "MongoDB", "Redis", "Pinecone"],
-    cloud:    ["AWS", "Docker", "Vercel", "GitHub Actions"],
-  },
-
-  architecture: ["microservices", "event-driven", "serverless", "MVC"],
-
-  funFact: "I debug with console.log and I'm not ashamed",
+export const brijesh = {
+  pronouns: "he/him",
+  now:      "Testing AI agents before their changes go live",
+  building: "PulseGate, Touch ID approval for risky releases",
+  learning: "GPU programming, one CUDA kernel at a time",
+  openTo:   "Full-time software engineering roles",
+  funFact:  "I debug with console.log and I'm not ashamed",
 };
 ```
 
----
-
-<div align="center">
-
-## ⚡ Tech Stack
-
-<table>
-<tr>
-<td align="center" width="50%">
-<b>🤖 AI & ML</b><br><br>
-<img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn&theme=dark" alt="Python, PyTorch, TensorFlow, scikit-learn" />
-</td>
-<td align="center" width="50%">
-<b>🎨 Frontend</b><br><br>
-<img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,threejs,tailwind&theme=dark" alt="TypeScript, JavaScript, React, Next.js, Three.js, Tailwind" />
-</td>
-</tr>
-<tr>
-<td align="center" width="50%">
-<b>⚙️ Backend</b><br><br>
-<img src="https://skillicons.dev/icons?i=fastapi,nodejs,express,graphql,cpp&theme=dark" alt="FastAPI, Node.js, Express, GraphQL, C++" />
-</td>
-<td align="center" width="50%">
-<b>☁️ Data & Cloud</b><br><br>
-<img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,aws,docker,vercel&theme=dark" alt="PostgreSQL, MongoDB, Redis, AWS, Docker, Vercel" />
-</td>
-</tr>
-</table>
-
-<img src="https://skillicons.dev/icons?i=git,github,githubactions,vscode,figma&theme=dark" alt="Git, GitHub, GitHub Actions, VS Code, Figma" />
-
-</div>
-
----
-
-## 🏗️ Things I've Built
+## Things I've built
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-**🤖 AI Voice Sales Agent**
+<img src="assets/pulsegate.svg" width="100%" alt="PulseGate holding release v2.4.0 with a risk score of 60 because it touches payment code and changed no tests, with Reject and Approve buttons." />
 
-```
-TYPE    Agentic AI System
-STACK   Python · WebRTC · FastAPI
-        LLM APIs
-RESULT  ↑ 40% simulation accuracy
-```
+### PulseGate
 
-> Autonomous voice agent that conducts real-time multi-turn sales conversations, handles objections, and adapts strategy based on conversational context.
+Holds a risky GitHub release until someone approves it with Touch ID. A Java service scores the risk, a Mac app signs the decision inside the Secure Enclave, and a live dashboard shows what is waiting.
+
+**Java, Spring Boot, Swift, Next.js, TypeScript, WebSockets, Playwright**
+
+Runs on my Mac today. The code is not public yet.
 
 </td>
 <td width="50%" valign="top">
 
-**👨‍💻 [Codetique](https://github.com/BrijeshRana1892/codetique)**
+<a href="https://github.com/BrijeshRana1892/LithoOpt-GPU"><img src="assets/lithoopt.svg" width="100%" alt="The word Litho as printed by the simulator. Uncorrected it smears and 728 pixels are wrong; with the optimized mask 240 are wrong." /></a>
 
-```
-TYPE    Real-time Collaboration
-STACK   React · WebSockets
-        Node.js · Monaco
-RESULT  < 50ms sync latency
-```
+### [LithoOpt](https://github.com/BrijeshRana1892/LithoOpt-GPU)
 
-> Pair programming platform with real-time code sync, multi-cursor editing, and a live execution sandbox for remote developer collaboration.
+Simulates how light prints a chip, then redraws the mask so the print comes out right. My CUDA kernels run 138× faster than the NumPy version, and a U-Net predicts the corrected mask in 6.7 ms.
+
+**Python, CUDA, C++, PyTorch, FastAPI, TypeScript**
+
+[Try the live demo](https://lithoopt.vercel.app)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-**🔬 [LithoOpt](https://github.com/BrijeshRana1892/lithoopt)**
+<a href="https://github.com/BrijeshRana1892/AI-CodeReview-Tool"><img src="assets/code-review.svg" width="100%" alt="A pull request diff with a review comment: High, SQL injection, the id goes straight into the query." /></a>
 
-```
-TYPE    GPU Simulation + ML
-STACK   Python · CUDA · PyTorch
-        FastAPI · TypeScript
-RESULT  138× faster on GPU
-```
+### [AI Code Review Tool](https://github.com/BrijeshRana1892/AI-CodeReview-Tool)
 
-> Chip-lithography simulator with hand-written CUDA kernels, multi-GPU tiling, and a U-Net that corrects photomasks. [Live demo](https://lithoopt.vercel.app)
+Reviews GitHub pull requests with an LLM that first looks up related code in the same repo. Findings show on the diff and can be posted back to GitHub.
 
-</td>
-<td width="50%" valign="top">
+**Node.js, Express, React, Redis, RAG, Docker**
 
-**🦙 [LLaMA Latency Benchmarking](https://github.com/BrijeshRana1892/COA-NOVA)**
-
-```
-TYPE    LLM Systems Research
-STACK   Python · LLaMA
-RESULT  Graduate CS project
-```
-
-> Benchmarks token-generation latency in LLaMA models to understand how fast they really generate text.
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-**📊 Campus AI Dashboard**
-
-```
-TYPE    ML Analytics Platform
-STACK   React · Python
-        scikit-learn
-RESULT  Predictive ML insights
-```
-
-> Intelligent dashboard using machine learning to predict and optimize campus resource utilization with actionable admin insights.
+The AI review work is in [pull request 1](https://github.com/BrijeshRana1892/AI-CodeReview-Tool/pull/1)
 
 </td>
 <td width="50%" valign="top">
 
-**📖 Digital Flipbook Platform**
+<a href="https://github.com/BrijeshRana1892/COA-NOVA"><img src="assets/llama-latency.svg" width="100%" alt="Line chart of median milliseconds per token from 64 to 1024 tokens of context. OpenLLaMA 3B rises from 60 to 87 ms, TinyLlama 1.1B from 20 to 32 ms." /></a>
 
-```
-TYPE    Interactive Publishing
-STACK   React · Canvas API
-        Node.js
-RESULT  Physics-based rendering
-```
+### [LLaMA latency study](https://github.com/BrijeshRana1892/COA-NOVA)
 
-> Publishing platform that transforms static content into interactive flipbooks with realistic page-turn animations and engagement analytics.
+Measures where the time goes when a language model writes each token on Apple silicon. Memory traffic is the main limit: halving the precision made it about 1.9× faster.
+
+**Python, PyTorch, Hugging Face, Metal**
+
+Graduate project, with a written paper
 
 </td>
 </tr>
 </table>
 
----
+Earlier full-stack projects: [Codetique](https://github.com/BrijeshRana1892/codetique), pair programming in the browser ([demo](https://codetique-brown.vercel.app)); [StudyTech](https://github.com/BrijeshRana1892/studyTech), a course platform with payments ([demo](https://study-tech-ashen.vercel.app)); and [Loadr](https://github.com/BrijeshRana1892/Loadr), file sharing that deletes files after a day ([demo](https://loadr-six.vercel.app)).
 
-<div align="center">
+## Experience
 
-## 📊 Stats
+| When | Role | What I did |
+|:--|:--|:--|
+| Jun&nbsp;2026<br>to&nbsp;now | **AI Systems Research Assistant**<br>CSU AI Research Initiative | Build Python tools that test AI agents and check their changes before rollout, across 500+ test runs |
+| May&nbsp;2025<br>to&nbsp;May&nbsp;2026 | **Software Engineer**<br>Associated Students, Inc., CSULB | Shipped React and TypeScript portals for 10K+ campus users, built payment APIs where a retry can't charge twice, and took on-call shifts |
+| Jun&nbsp;2023<br>to&nbsp;Jan&nbsp;2025 | **Software Engineer**<br>Zluck Solutions, India | Built backend services and kept background jobs at 99.2% completion with worker pools, retries and dead-letter queues |
+| Dec&nbsp;2022<br>to&nbsp;May&nbsp;2023 | **Software Engineer Intern**<br>Crest Data Systems, India | Fixed parsing and memory bugs in a C/C++ log engine with gdb and Valgrind |
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=BrijeshRana1892&theme=tokyonight" width="95%" alt="Contribution graph" />
+**Education:** M.S. in Computer Science, California State University, Long Beach, 2026 (GPA 3.8). B.Tech. in Computer Science and Engineering, Charotar University of Science and Technology, 2023 (GPA 3.7).
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=BrijeshRana1892&theme=tokyonight" width="32%" alt="Repos per language" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=BrijeshRana1892&theme=tokyonight" width="32%" alt="Most commit language" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=BrijeshRana1892&theme=tokyonight" width="32%" alt="Stats" />
+## Tech stack
 
-<br><br>
+<table>
+<tr>
+<td width="50%" valign="top">
 
-<img src="https://streak-stats.demolab.com?user=BrijeshRana1892&theme=tokyonight&hide_border=true&background=1a1b27&stroke=6C63FF&ring=6C63FF&fire=00d4ff&currStreakLabel=00d4ff&sideLabels=6C63FF" alt="Contribution streak" />
+**Languages**
 
-<br><br>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java%2Cpython%2Cts%2Cjs%2Cswift%2Ccpp%2Cc%2Cgo%2Cbash&perline=9&theme=dark" /><img src="https://skillicons.dev/icons?i=java%2Cpython%2Cts%2Cjs%2Cswift%2Ccpp%2Cc%2Cgo%2Cbash&perline=9&theme=light" alt="" /></picture>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BrijeshRana1892/BrijeshRana1892/output/github-snake-dark.svg" />
-  <img src="https://raw.githubusercontent.com/BrijeshRana1892/BrijeshRana1892/output/github-snake.svg" width="100%" alt="Snake eating my contribution graph" />
-</picture>
+Java, Python, TypeScript, JavaScript, Swift, C++, C, Go, Bash, SQL
 
-</div>
+</td>
+<td width="50%" valign="top">
 
----
+**Web and backend**
 
-## 🛤️ Experience
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react%2Cnextjs%2Cnodejs%2Cspring%2Cfastapi&perline=9&theme=dark" /><img src="https://skillicons.dev/icons?i=react%2Cnextjs%2Cnodejs%2Cspring%2Cfastapi&perline=9&theme=light" alt="" /></picture>
 
-```
-  2025 — PRESENT    Software Developer
-                    Associated Students Inc., CSULB
-                    React · JavaScript · Web Development
+React, Next.js, Node.js, Spring Boot, FastAPI, REST, gRPC, WebSockets
 
-  2024 — PRESENT    MS Computer Science
-                    California State University, Long Beach
-                    Focus: AI/ML · Advanced Systems
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-  2022 — 2023       Software Engineer
-                    Zluck Solutions, India
-                    React · Node.js · MongoDB · REST APIs
+**Data and cloud**
 
-  2021 — 2022       Software Engineering Intern
-                    Crest Data Systems, India
-                    Python · AWS · Docker · Git
-```
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postgres%2Credis%2Ckafka%2Ccassandra%2Caws%2Cdocker%2Ckubernetes&perline=9&theme=dark" /><img src="https://skillicons.dev/icons?i=postgres%2Credis%2Ckafka%2Ccassandra%2Caws%2Cdocker%2Ckubernetes&perline=9&theme=light" alt="" /></picture>
 
----
+PostgreSQL, Redis, Kafka, Cassandra, AWS, Docker, Kubernetes
 
-## 🎯 What's Next
+</td>
+<td width="50%" valign="top">
 
-| | |
-|:---:|---|
-| 🔍 | **Open to new opportunities** in software engineering, AI/ML and agentic systems |
-| 🧪 | Exploring **multi-agent orchestration** and **multimodal AI pipelines** |
-| ⚡ | Going deeper into **GPU programming**: CUDA kernels, cuFFT and multi-GPU work |
-| 🌐 | Building a **cinematic 3D portfolio** with Next.js, Three.js and GSAP |
+**AI, testing and tools**
 
----
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=pytorch%2Cgithubactions%2Clinux%2Cgit&perline=9&theme=dark" /><img src="https://skillicons.dev/icons?i=pytorch%2Cgithubactions%2Clinux%2Cgit&perline=9&theme=light" alt="" /></picture>
 
-<div align="center">
+PyTorch, CUDA, LangChain, LangGraph, OpenAI API, Playwright, JUnit, PyTest, OpenTelemetry, GitHub Actions, Linux
 
-## 📬 Let's Connect
-
-<a href="https://www.linkedin.com/in/brijesh-tech"><img src="https://img.shields.io/badge/-LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-&nbsp;
-<a href="https://brijesh-rana-portfolio.vercel.app"><img src="https://img.shields.io/badge/-PORTFOLIO-6C63FF?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-&nbsp;
-<a href="https://x.com/Brijesh0302"><img src="https://img.shields.io/badge/-X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
-&nbsp;
-<a href="https://github.com/BrijeshRana1892"><img src="https://img.shields.io/badge/-GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-
-<br><br>
-
-> *"The best code is the code that ships."*
+</td>
+</tr>
+</table>
 
 <br>
 
-<img src="https://komarev.com/ghpvc/?username=BrijeshRana1892&style=for-the-badge&color=6C63FF&labelColor=0e0e1a&label=PROFILE+VIEWS" alt="Profile views" />
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6C63FF,100:00d4ff&height=80&section=footer" width="100%" alt="" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BrijeshRana1892/BrijeshRana1892/output/github-snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/BrijeshRana1892/BrijeshRana1892/output/github-snake.svg" width="100%" alt="A snake eating the squares of my GitHub contribution graph" />
+</picture>
