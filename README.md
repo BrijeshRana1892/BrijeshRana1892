@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/hero.svg" width="100%" alt="Brijesh Rana. I build web apps, the services behind them, and the checks that stop a bad release. Dots run along a track; one is held at a gate until a fingerprint lets it through." />
+<img src="assets/hero.svg" width="100%" alt="Brijesh Rana. I build AI systems, the services behind them, and the checks that stop a bad release. Dots run along a track; one is held at a gate until a fingerprint lets it through." />
 
 <br><br>
 
@@ -8,20 +8,30 @@
 
 </div>
 
-I'm a software engineer with 3+ years of experience across backend services, React apps and AI tooling. I just finished my M.S. in Computer Science at Cal State Long Beach, and I'm looking for a full-time software engineering role.
+I'm a software engineer with 3+ years of experience, and my current work is mostly AI: RAG, agents, and the tests that show whether they can be trusted. I just finished my M.S. in Computer Science at Cal State Long Beach, and I'm looking for a full-time software or AI engineering role.
 
 ```ts
 // brijesh.config.ts
 
 export const brijesh = {
   pronouns: "he/him",
+  focus:    ["RAG", "AI agents", "LLM evaluation"],
   now:      "Testing AI agents before their changes go live",
   building: "PulseGate, Touch ID approval for risky releases",
-  learning: "GPU programming, one CUDA kernel at a time",
-  openTo:   "Full-time software engineering roles",
+  next:     "A multi-RAG project",
+  openTo:   "Full-time software and AI engineering roles",
   funFact:  "I debug with console.log and I'm not ashamed",
 };
 ```
+
+## What I do with AI
+
+| Area | What I do |
+|:--|:--|
+| **RAG** | Split code by function, embed it, search it, and drop any source the model cites but was never shown |
+| **Agents** | Build LangChain agents that use tools, with checks on what they are allowed to change |
+| **Evaluation** | Score agent behavior across 500+ test runs before anything is rolled out |
+| **Models and GPUs** | Train a U-Net in PyTorch, write CUDA kernels, and measure where LLM response time goes |
 
 ## Things I've built
 
@@ -29,41 +39,13 @@ export const brijesh = {
 <tr>
 <td width="50%" valign="top">
 
-<img src="assets/pulsegate.svg" width="100%" alt="PulseGate holding release v2.4.0 with a risk score of 60 because it touches payment code and changed no tests, with Reject and Approve buttons." />
-
-### PulseGate
-
-Holds a risky GitHub release until someone approves it with Touch ID. A Java service scores the risk, a Mac app signs the decision inside the Secure Enclave, and a live dashboard shows what is waiting.
-
-**Java, Spring Boot, Swift, Next.js, TypeScript, WebSockets, Playwright**
-
-Runs on my Mac today. The code is not public yet.
-
-</td>
-<td width="50%" valign="top">
-
-<a href="https://github.com/BrijeshRana1892/LithoOpt-GPU"><img src="assets/lithoopt.svg" width="100%" alt="The word Litho as printed by the simulator. Uncorrected it smears and 728 pixels are wrong; with the optimized mask 240 are wrong." /></a>
-
-### [LithoOpt](https://github.com/BrijeshRana1892/LithoOpt-GPU)
-
-Simulates how light prints a chip, then redraws the mask so the print comes out right. My CUDA kernels run 138× faster than the NumPy version, and a U-Net predicts the corrected mask in 6.7 ms.
-
-**Python, CUDA, C++, PyTorch, FastAPI, TypeScript**
-
-[Try the live demo](https://lithoopt.vercel.app)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<a href="https://github.com/BrijeshRana1892/AI-CodeReview-Tool"><img src="assets/code-review.svg" width="100%" alt="A pull request diff with a review comment: High, SQL injection, the id goes straight into the query." /></a>
+<a href="https://github.com/BrijeshRana1892/AI-CodeReview-Tool"><img src="assets/code-review.svg" width="100%" alt="A changed line of code is matched with two related files and the OWASP security notes, and together they produce one finding: High, SQL injection." /></a>
 
 ### [AI Code Review Tool](https://github.com/BrijeshRana1892/AI-CodeReview-Tool)
 
-Reviews GitHub pull requests with an LLM that first looks up related code in the same repo. Findings show on the diff and can be posted back to GitHub.
+A RAG pipeline that reviews GitHub pull requests. It looks up related code in the repo and a set of security and best-practice notes, then asks an LLM for findings and shows them on the diff.
 
-**Node.js, Express, React, Redis, RAG, Docker**
+**RAG, embeddings, vector search, OpenAI API, Node.js, React, Redis**
 
 The AI review work is in [pull request 1](https://github.com/BrijeshRana1892/AI-CodeReview-Tool/pull/1)
 
@@ -79,6 +61,34 @@ Measures where the time goes when a language model writes each token on Apple si
 **Python, PyTorch, Hugging Face, Metal**
 
 Graduate project, with a written paper
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://github.com/BrijeshRana1892/LithoOpt-GPU"><img src="assets/lithoopt.svg" width="100%" alt="The word Litho as printed by the simulator. Uncorrected it smears and 728 pixels are wrong; with the optimized mask 240 are wrong." /></a>
+
+### [LithoOpt](https://github.com/BrijeshRana1892/LithoOpt-GPU)
+
+Simulates how light prints a chip, then redraws the mask so the print comes out right. My CUDA kernels run 138× faster than the NumPy version, and a U-Net predicts the corrected mask in 6.7 ms.
+
+**Python, CUDA, C++, PyTorch, FastAPI, TypeScript**
+
+[Try the live demo](https://lithoopt.vercel.app)
+
+</td>
+<td width="50%" valign="top">
+
+<img src="assets/pulsegate.svg" width="100%" alt="PulseGate holding release v2.4.0 with a risk score of 60 because it touches payment code and changed no tests, with Reject and Approve buttons." />
+
+### PulseGate
+
+Holds a risky GitHub release until someone approves it with Touch ID. A Java service scores the risk, a Mac app signs the decision inside the Secure Enclave, and a live dashboard shows what is waiting.
+
+**Java, Spring Boot, Swift, Next.js, TypeScript, WebSockets, Playwright**
+
+Runs on my Mac today. The code is not public yet.
 
 </td>
 </tr>
@@ -100,6 +110,17 @@ Earlier full-stack projects: [Codetique](https://github.com/BrijeshRana1892/code
 ## Tech stack
 
 <table>
+<tr>
+<td colspan="2" valign="top">
+
+**AI and RAG**
+
+<img src="https://img.shields.io/badge/LangChain-6c63ff?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" /> <img src="https://img.shields.io/badge/LangGraph-6c63ff?style=for-the-badge&logo=langgraph&logoColor=white" alt="LangGraph" /> <img src="https://img.shields.io/badge/OpenAI%20API-6c63ff?style=for-the-badge" alt="OpenAI API" /> <img src="https://img.shields.io/badge/Pinecone-6c63ff?style=for-the-badge" alt="Pinecone" /> <img src="https://img.shields.io/badge/PyTorch-6c63ff?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" /> <img src="https://img.shields.io/badge/Hugging%20Face-6c63ff?style=for-the-badge&logo=huggingface&logoColor=white" alt="Hugging Face" /> <img src="https://img.shields.io/badge/CUDA-6c63ff?style=for-the-badge&logo=nvidia&logoColor=white" alt="CUDA" />
+
+Retrieval-augmented generation, embeddings, vector search, tool-using agents, LLM evaluation, structured output
+
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 
@@ -132,11 +153,11 @@ PostgreSQL, Redis, Kafka, Cassandra, AWS, Docker, Kubernetes
 </td>
 <td width="50%" valign="top">
 
-**AI, testing and tools**
+**Testing and tools**
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=pytorch%2Cgithubactions%2Clinux%2Cgit&perline=9&theme=dark" /><img src="https://skillicons.dev/icons?i=pytorch%2Cgithubactions%2Clinux%2Cgit&perline=9&theme=light" alt="" /></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=jest%2Cgithubactions%2Clinux%2Cgit&perline=9&theme=dark" /><img src="https://skillicons.dev/icons?i=jest%2Cgithubactions%2Clinux%2Cgit&perline=9&theme=light" alt="" /></picture>
 
-PyTorch, CUDA, LangChain, LangGraph, OpenAI API, Playwright, JUnit, PyTest, OpenTelemetry, GitHub Actions, Linux
+Playwright, Jest, JUnit, PyTest, OpenTelemetry, GitHub Actions, Linux, Git
 
 </td>
 </tr>
